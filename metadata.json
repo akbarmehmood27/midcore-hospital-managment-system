@@ -1,0 +1,6 @@
+{
+  "name": "MedCore Hospital Management System",
+  "description": "A full-stack hospital management platform with role-based access for admins, doctors, and receptionists, patient records, conflict-checked appointments, prescriptions, departments, reports, and notifications.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
